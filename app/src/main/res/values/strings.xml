@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Truham_SokogardenApp</string>
+    <string name="make_payment">MAKE PAYMENT</string>
+    <string name="phone_hint">Phone Number (+254...)</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="about">
+        Welcome to our eCommerce app, a simple user-friendly platform designed to streamline your online shopping experience and make it easier and accessible to anyone.\n
+        users can quickly sign up to create an account, securely sign in, browse a wide range of products with detailed descriptions and images\n
+        Our seamless checkout process allows faster purchases
+    </string>
+</resources>

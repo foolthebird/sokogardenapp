@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Futuristic Palette -->
+    <color name="bg_dark">#0B0E14</color>
+    <color name="card_dark">#1A1D26</color>
+    <color name="neon_blue">#00F2FF</color>
+    <color name="neon_purple">#BC00FF</color>
+    <color name="neon_pink">#FF00D4</color>
+    <color name="text_main">#E0E0E0</color>
+    <color name="text_secondary">#909090</color>
+
+    <color name="primary_dark">#0B0E14</color>
+    <color name="accent_color">#00F2FF</color>
+</resources>
